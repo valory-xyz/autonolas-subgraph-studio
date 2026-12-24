@@ -2,6 +2,8 @@
 
 Monorepo of [The Graph](https://thegraph.com/) subgraphs for the Autonolas/Olas ecosystem. Hosted on The Graph Studio.
 
+New subgraphs hosted on The Graph Studio go in this repo. Squids, and subgraphs hosted on our own graph node, go in `autonolas-subgraph`.
+
 ## Repository Structure
 
 ```

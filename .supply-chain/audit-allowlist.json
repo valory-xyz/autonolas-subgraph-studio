@@ -29,6 +29,15 @@
       "review": "2027-01-22"
     },
     {
+      "id": 1253814,
+      "ghsa": "GHSA-m5fg-qjq5-56fv",
+      "package": "decompress",
+      "severity": "high",
+      "reason": "Symlink creation during archive extraction. Same package, path and exposure as 1240094, which holds the rationale: graph-cli calls decompress only in `graph node`, which no script or workflow in this repo runs. No upstream fix (fix in <0.0.0). Revisit with 1122670 and 1240094.",
+      "added": "2026-12-24",
+      "review": "2027-01-22"
+    },
+    {
       "id": 1243066,
       "ghsa": "GHSA-mrhx-c7xc-m3w5",
       "package": "zod",
